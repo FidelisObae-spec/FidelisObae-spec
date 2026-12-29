@@ -26,6 +26,8 @@ Based in Nakuru, Kenya. I come from an ICT background in networks, systems and a
 - [advanced-customer-analytics](https://github.com/FidelisObae-spec/advanced-customer-analytics) — SQL + Python customer analytics pipeline
 - [Fidelis-Obae](https://github.com/FidelisObae-spec/Fidelis-Obae) — portfolio repo and learning journey
 
-## Tooling I work with
+## Languages & tooling
 
-Python · Ansible · SQL · SQLite · Git & GitHub Actions · JSON / YAML
+**Python and NetDevOps operations first** — automating network operations safely, with Ansible and YAML alongside Python.
+
+Also in my stack: **SQL**, **JavaScript / TypeScript**, **HTML & CSS**, SQLite, Git & GitHub Actions, JSON.

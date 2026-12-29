@@ -19,6 +19,11 @@ Based in Nakuru, Kenya. I come from an ICT background in networks, systems and a
 | [network-config-ci-validator](https://github.com/FidelisObae-spec/network-config-ci-validator) | Pre-change validator for network topology JSON — catches duplicate IPs, bad VLANs and broken links |
 | [net-ipam-lite](https://github.com/FidelisObae-spec/net-ipam-lite) | Small IPv4 IPAM CLI in Python with SQLite-backed pools and reservations |
 | [net-slo-monitor](https://github.com/FidelisObae-spec/net-slo-monitor) | Analyzer for synthetic probe data: availability and latency summaries against SLO targets |
+| [net-backup-verifier](https://github.com/FidelisObae-spec/net-backup-verifier) | Offline verifier for config backups — SHA-256 manifest checks, freshness policy and SQLite inventory |
+| [net-playbook-linter](https://github.com/FidelisObae-spec/net-playbook-linter) | Static linter for Ansible playbooks — task/play hygiene rules in Python + YAML, runs fully offline |
+| [net-capacity-forecaster](https://github.com/FidelisObae-spec/net-capacity-forecaster) | Forecasts when interfaces cross a utilisation threshold from counter samples, SQL-backed |
+| [net-vlan-auditor](https://github.com/FidelisObae-spec/net-vlan-auditor) | Audits switchport/VLAN inventory against a VLAN policy — access/trunk hygiene findings in SQLite |
+| [net-topology-mapper](https://github.com/FidelisObae-spec/net-topology-mapper) | Builds topology graphs from LLDP/CDP neighbour CSVs with an interactive HTML/JavaScript viewer |
 
 ## Elsewhere here
 

@@ -29,6 +29,14 @@ Based in Nakuru, Kenya. I come from an ICT background in networks, systems and a
 | [net-config-security-auditor](https://github.com/FidelisObae-spec/net-config-security-auditor) | Read-only offline auditor for device configs — flags Telnet, plain HTTP, default SNMP communities and weak passwords |
 | [net-router-log-analyzer](https://github.com/FidelisObae-spec/net-router-log-analyzer) | Offline router log analyser in Python — counts messages by mnemonic and interface, filter by interface or keyword |
 
+## Web & data projects
+
+- [react-netdevops-dashboard](https://github.com/FidelisObae-spec/react-netdevops-dashboard) — React + Vite NetDevOps dashboard over synthetic device data: search, status filters and sorting
+- [react-change-ticket-board](https://github.com/FidelisObae-spec/react-change-ticket-board) — React kanban board for network change tickets: add, filter, expand and move tickets between columns
+- [js-config-diff-viewer](https://github.com/FidelisObae-spec/js-config-diff-viewer) — offline vanilla-JavaScript diff viewer for device configs: paste old/new, see added and removed lines highlighted
+- [slo-uptime-chart-js](https://github.com/FidelisObae-spec/slo-uptime-chart-js) — vanilla-JavaScript SLO/uptime chart from synthetic probe data: availability, latency stats and downtime windows
+- [sql-network-inventory](https://github.com/FidelisObae-spec/sql-network-inventory) — SQLite network inventory/IPAM schema with synthetic seed data and reporting queries whose results are checked by tests
+
 ## Elsewhere here
 
 - [netdevops-automation-labs](https://github.com/FidelisObae-spec/netdevops-automation-labs) — Ansible playbooks, Python automation scripts and learning notes

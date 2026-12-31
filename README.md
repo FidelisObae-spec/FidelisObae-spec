@@ -24,6 +24,10 @@ Based in Nakuru, Kenya. I come from an ICT background in networks, systems and a
 | [net-capacity-forecaster](https://github.com/FidelisObae-spec/net-capacity-forecaster) | Forecasts when interfaces cross a utilisation threshold from counter samples, SQL-backed |
 | [net-vlan-auditor](https://github.com/FidelisObae-spec/net-vlan-auditor) | Audits switchport/VLAN inventory against a VLAN policy — access/trunk hygiene findings in SQLite |
 | [net-topology-mapper](https://github.com/FidelisObae-spec/net-topology-mapper) | Builds topology graphs from LLDP/CDP neighbour CSVs with an interactive HTML/JavaScript viewer |
+| [net-subnet-calculator](https://github.com/FidelisObae-spec/net-subnet-calculator) | IPv4 CIDR calculator in Python — network/broadcast, netmask, usable hosts for any prefix |
+| [net-host-discovery](https://github.com/FidelisObae-spec/net-host-discovery) | Lab/authorised-network-only host discovery in Python — ping a private range, save live hosts to CSV, safety guardrails built in |
+| [net-config-security-auditor](https://github.com/FidelisObae-spec/net-config-security-auditor) | Read-only offline auditor for device configs — flags Telnet, plain HTTP, default SNMP communities and weak passwords |
+| [net-router-log-analyzer](https://github.com/FidelisObae-spec/net-router-log-analyzer) | Offline router log analyser in Python — counts messages by mnemonic and interface, filter by interface or keyword |
 
 ## Elsewhere here
 
